@@ -776,6 +776,27 @@
     "ini": "2026-11-25",
     "plataforma": "download"
    }
+  },
+  {
+   "id": "460c00493e",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Vacancy",
+    "en": "Vacancy",
+    "ptbr": "Temos Vagas",
+    "ano": "2007",
+    "autor": "Nimród Antal",
+    "plataforma": "hbo max",
+    "imdb": "6.2",
+    "imdbId": "tt0452702",
+    "aval": "N:6.5",
+    "status": "Concluído",
+    "ini": "2026-11-29",
+    "fim": "2026-11-29",
+    "row": 1640,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
