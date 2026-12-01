@@ -852,6 +852,15 @@
     "autor": "Saber Interactive - Saber Interactive",
     "auto": true
    }
+  },
+  {
+   "id": "a64ac18e6f",
+   "rev": 1,
+   "item": {
+    "status": "Concluído",
+    "fim": "2026-12-01",
+    "aval": "N:7"
+   }
   }
  ],
  "tarefas": [
