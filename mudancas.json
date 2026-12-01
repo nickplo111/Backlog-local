@@ -818,6 +818,30 @@
     "row": 1641,
     "auto": true
    }
+  },
+  {
+   "id": "59ce686143",
+   "rev": 2,
+   "item": {
+    "status": "Concluído",
+    "fim": "2026-11-26",
+    "aval": "N:6.5"
+   }
+  },
+  {
+   "id": "62de32708d",
+   "rev": 1,
+   "item": {
+    "tipo": "Game",
+    "nome": "Hellraiser 2026",
+    "en": "Hellraiser",
+    "ano": "2026",
+    "plataforma": "steam",
+    "status": "Em andamento",
+    "ini": "2026-11-26",
+    "row": 1642,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
