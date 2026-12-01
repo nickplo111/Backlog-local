@@ -797,6 +797,27 @@
     "row": 1640,
     "auto": true
    }
+  },
+  {
+   "id": "cfd4dc7d9a",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Last House",
+    "en": "The Last House",
+    "ano": "2026",
+    "autor": "Louis Leterrier",
+    "plataforma": "netflix",
+    "imdb": "5.5",
+    "imdbId": "tt32268156",
+    "aval": "N:6 TM:6",
+    "status": "Concluído",
+    "ini": "2026-11-28",
+    "fim": "2026-11-28",
+    "companhia": true,
+    "row": 1641,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
