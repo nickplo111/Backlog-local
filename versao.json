@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-03 22:17:50",
+ "versao": "2026-12-03 22:18:16",
  "arquivos": {
   "backlog.html": "691e70bf3c3633192ddbd3f1d64c7a1141b64ebcedf0008015240e1dc3f11244",
   "claude-local.js": "823217967a8cbfba36646d59d0823ae5957840aaa8a03f66649b54c5383fd376",
@@ -7,6 +7,6 @@
   "icone.png": "2a1472fec43c1bb4ac46ee557a5762616195c73c70faed3ab9c5891a1d1e37a9",
   "icone.ico": "948a140467f7a4ff844a29abee359c8be5f8f39ce0f50a47e07d0d54953f44a0",
   "LEIA-ME.txt": "856316e4f1461f623be020671f5a20fd05b3f4d47c3580fabea840badc46644b",
-  "mudancas.json": "4e333f5c4e1d20f5f73371a14ec1a818889a95efbf511101a2aa515c122d4213"
+  "mudancas.json": "dccb958e20f4b3abc63b818a97022851c10f7fd66780e46764cb28ea926be86a"
  }
 }
