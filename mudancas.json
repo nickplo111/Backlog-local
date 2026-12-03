@@ -880,6 +880,21 @@
     "row": 1643,
     "auto": true
    }
+  },
+  {
+   "id": "462534c558",
+   "rev": 1,
+   "item": {
+    "tipo": "Livro",
+    "nome": "O Jogador",
+    "ptbr": "O Jogador",
+    "en": "The Gambler",
+    "ano": "1866",
+    "autor": "Fiódor Dostoiévski",
+    "status": "Em andamento",
+    "ini": "2026-12-02",
+    "row": 1644
+   }
   }
  ],
  "tarefas": [
