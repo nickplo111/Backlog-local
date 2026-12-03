@@ -861,6 +861,25 @@
     "fim": "2026-12-01",
     "aval": "N:7"
    }
+  },
+  {
+   "id": "e11e7396fd",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Skinamarink",
+    "en": "Skinamarink",
+    "ano": "2023",
+    "autor": "Kyle Edward Ball",
+    "plataforma": "download",
+    "imdb": "4.7",
+    "imdbId": "tt21307994",
+    "status": "Dropado",
+    "ini": "2026-12-03",
+    "fim": "2026-12-03",
+    "row": 1643,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
