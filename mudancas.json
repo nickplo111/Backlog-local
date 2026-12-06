@@ -902,6 +902,24 @@
    "item": {
     "plataforma": "físico"
    }
+  },
+  {
+   "id": "ae7aaeadc5",
+   "rev": 1,
+   "item": {
+    "tipo": "Anime",
+    "nome": "Another",
+    "en": "Another",
+    "ano": "2012",
+    "autor": "Yukito Ayatsuji",
+    "plataforma": "download",
+    "imdb": "7.4",
+    "imdbId": "tt2176165",
+    "status": "Em andamento",
+    "ini": "2026-12-06",
+    "row": 1645,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
