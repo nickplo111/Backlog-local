@@ -1256,6 +1256,22 @@
    "item": {
     "plataforma": "HBO Max"
    }
+  },
+  {
+   "id": "6b1cb0b7b5",
+   "rev": 1,
+   "item": {
+    "tipo": "Game",
+    "nome": "Cronos: The New Dawn - Lazarus (DLC)",
+    "en": "Cronos: Lazarus",
+    "ano": "2026",
+    "autor": "Bloober Team, PixelAnt Games - Bloober Team SA",
+    "plataforma": "steam",
+    "status": "Em andamento",
+    "ini": "2026-12-06",
+    "row": 1647,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
