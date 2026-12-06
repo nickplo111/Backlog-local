@@ -929,6 +929,23 @@
     "fim": "2026-12-02",
     "aval": "N:5"
    }
+  },
+  {
+   "id": "f3eeb06437",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "O Hóspede oculto",
+    "ptbr": "O Hóspede oculto",
+    "ano": "2026",
+    "plataforma": "HBO",
+    "aval": "N:8.5",
+    "status": "Concluído",
+    "ini": "2026-12-01",
+    "fim": "2026-12-01",
+    "row": 1646,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
