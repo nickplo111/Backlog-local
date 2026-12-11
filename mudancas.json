@@ -1281,6 +1281,52 @@
     "fim": "2026-12-07",
     "aval": "N:7.5"
    }
+  },
+  {
+   "id": "98107bd703",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Colony",
+    "en": "Colony",
+    "ano": "2026",
+    "plataforma": "download",
+    "imdb": "6.5",
+    "imdbId": "tt34385135",
+    "status": "Em andamento",
+    "ini": "2026-12-05",
+    "row": 1648,
+    "auto": true
+   }
+  },
+  {
+   "id": "fcb054ade5",
+   "rev": 1,
+   "item": {
+    "tipo": "Série",
+    "nome": "Crystal Lake",
+    "en": "Crystal Lake",
+    "ano": "2026",
+    "plataforma": "download",
+    "imdb": "7.5",
+    "imdbId": "tt23148340",
+    "aval": "N:5",
+    "status": "Concluído",
+    "ini": "2026-12-09",
+    "fim": "2026-12-11",
+    "row": 1649,
+    "auto": true
+   }
+  },
+  {
+   "id": "a085f9f79a",
+   "rev": 1,
+   "item": {
+    "status": "Concluído",
+    "fim": "2026-12-09",
+    "aval": "N:6.5",
+    "plataforma": "download"
+   }
   }
  ],
  "tarefas": [
