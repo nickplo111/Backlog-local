@@ -1336,6 +1336,80 @@
     "fim": "2026-12-11",
     "aval": "N:5"
    }
+  },
+  {
+   "id": "822107448f",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Saccharine",
+    "en": "Saccharine",
+    "ano": "2026",
+    "plataforma": "prime",
+    "imdb": "5.9",
+    "imdbId": "tt35050712",
+    "status": "Em andamento",
+    "ini": "2026-12-13",
+    "row": 1650
+   }
+  },
+  {
+   "id": "710a180542",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Family",
+    "en": "Family",
+    "ano": "2024",
+    "plataforma": "download",
+    "imdb": "5.0",
+    "imdbId": "tt30834999",
+    "aval": "N:4",
+    "status": "Concluído",
+    "ini": "2026-12-08",
+    "fim": "2026-12-08",
+    "row": 1651
+   }
+  },
+  {
+   "id": "efa0b676f9",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Breeder",
+    "en": "Breeder",
+    "ano": "2026",
+    "plataforma": "download",
+    "imdb": "6.1",
+    "imdbId": "tt9213874",
+    "status": "Em andamento",
+    "ini": "2026-12-10",
+    "row": 1652
+   }
+  },
+  {
+   "id": "09e9b5aa17",
+   "rev": 1,
+   "item": {
+    "tipo": "Game",
+    "nome": "Chained Echoes",
+    "en": "Chained Echoes",
+    "ano": "2022",
+    "autor": "Umami Tiger - Deck13, WhisperGames",
+    "plataforma": "steam deck",
+    "status": "Em andamento",
+    "ini": "2026-12-08",
+    "row": 1653
+   }
+  },
+  {
+   "id": "60f663ce7d",
+   "rev": 1,
+   "item": {
+    "status": "Concluído",
+    "fim": "2026-12-13",
+    "aval": "N:4.5"
+   }
   }
  ],
  "tarefas": [
