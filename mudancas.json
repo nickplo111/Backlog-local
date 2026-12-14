@@ -1449,6 +1449,22 @@
    "item": {
     "capa_url": "https://covers.openlibrary.org/b/isbn/9789722327442-L.jpg"
    }
+  },
+  {
+   "id": "9e3ba18a39",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Proxies",
+    "en": "Proxies",
+    "ano": "2026",
+    "plataforma": "download",
+    "imdbId": "tt38973703",
+    "status": "Em andamento",
+    "ini": "2026-12-14",
+    "row": 1654,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
