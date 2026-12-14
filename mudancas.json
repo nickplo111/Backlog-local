@@ -1417,6 +1417,24 @@
    "item": {
     "autor": "Natalie Erika James"
    }
+  },
+  {
+   "id": "adca0a87f1",
+   "rev": 1,
+   "item": {
+    "status": "Concluído",
+    "fim": "2026-12-14",
+    "aval": "N:5"
+   }
+  },
+  {
+   "id": "822107448f",
+   "rev": 3,
+   "item": {
+    "status": "Concluído",
+    "fim": "2026-12-13",
+    "aval": "N:3.5"
+   }
   }
  ],
  "tarefas": [
