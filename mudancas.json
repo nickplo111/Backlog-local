@@ -1484,6 +1484,24 @@
     "aval": "N:7",
     "plataforma": "HBO Max"
    }
+  },
+  {
+   "id": "c3cb265dd4",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Whistler",
+    "en": "The Whistler",
+    "ptbr": "O Assobiador",
+    "ano": "2026",
+    "plataforma": "HBO Max",
+    "imdb": "4.3",
+    "imdbId": "tt1776340",
+    "status": "Em andamento",
+    "ini": "2026-12-15",
+    "row": 1655,
+    "auto": true
+   }
   }
  ],
  "tarefas": [
