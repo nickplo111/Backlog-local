@@ -60,7 +60,7 @@ def _baixar(nome, tempo=15):
 def atualizar():
     """Devolve a lista de arquivos atualizados (vazia se já estava em dia ou sem internet)."""
     try:
-        info = json.loads(_baixar('versao.json', 6).decode('utf-8'))
+        info = json.loads(_baixar('versao.json', 30).decode('utf-8'))
         arquivos = info['arquivos']
     except Exception:
         return []
