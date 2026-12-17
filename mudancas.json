@@ -1,5 +1,5 @@
 {
- "versao": "2026-11-19 fontes novas (IMDb oficial, TVmaze, Google Livros), Other Mommy, Insidious",
+ "versao": "2026-12-17 14:07:57",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1500,6 +1500,27 @@
     "status": "Em andamento",
     "ini": "2026-12-15",
     "row": 1655,
+    "auto": true
+   }
+  },
+  {
+   "id": "7d2e91a4c0",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Hostel: Part II",
+    "en": "Hostel: Part II",
+    "ptbr": "O Albergue 2",
+    "ano": "2007",
+    "autor": "Eli Roth",
+    "plataforma": "HBO Max",
+    "imdb": "5.5",
+    "imdbId": "tt0498353",
+    "status": "Concluído",
+    "ini": "2026-12-16",
+    "fim": "2026-12-16",
+    "aval": "N:5",
+    "row": 1656,
     "auto": true
    }
   }
