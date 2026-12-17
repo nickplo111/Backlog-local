@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-17 15:03:15",
+ "versao": "2026-12-17 16:51:58",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1540,6 +1540,23 @@
     "status": "Em andamento",
     "ini": "2026-12-17",
     "row": 1657,
+    "auto": true
+   }
+  },
+  {
+   "id": "a51d8e6f02",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "You Can't Leave",
+    "en": "You Can't Leave",
+    "ano": "2026",
+    "plataforma": "download",
+    "imdb": "4.7",
+    "imdbId": "tt42192423",
+    "status": "Em andamento",
+    "ini": "2026-12-17",
+    "row": 1658,
     "auto": true
    }
   }
