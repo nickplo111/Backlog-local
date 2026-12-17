@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-17 14:07:57",
+ "versao": "2026-12-17 15:03:15",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1521,6 +1521,25 @@
     "fim": "2026-12-16",
     "aval": "N:5",
     "row": 1656,
+    "auto": true
+   }
+  },
+  {
+   "id": "4b9f0c27e1",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Project Hail Mary",
+    "en": "Project Hail Mary",
+    "ptbr": "Projeto Hail Mary",
+    "ano": "2026",
+    "autor": "Phil Lord, Christopher Miller",
+    "plataforma": "download",
+    "imdb": "8.2",
+    "imdbId": "tt12042730",
+    "status": "Em andamento",
+    "ini": "2026-12-17",
+    "row": 1657,
     "auto": true
    }
   }
