@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-19 20:37:17",
+ "versao": "2026-12-19 20:53:38",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1633,6 +1633,24 @@
     "fim": "2026-12-19",
     "aval": "N:8.5",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "9c2e4a7f13",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Twelve Angry Men",
+    "en": "Twelve Angry Men",
+    "ano": "1957",
+    "autor": "Sidney Lumet",
+    "plataforma": "prime",
+    "imdb": "9.0",
+    "imdbId": "tt0050083",
+    "status": "Em andamento",
+    "ini": "2026-12-19",
+    "row": 1661,
+    "auto": true
    }
   }
  ],
