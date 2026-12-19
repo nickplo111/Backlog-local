@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-17 21:58:21",
+ "versao": "2026-12-19 14:24:18",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1585,6 +1585,45 @@
     "fim": "2026-12-17",
     "aval": "N:3",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "e3a7b92c15",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Sator",
+    "en": "Sator",
+    "ano": "2019",
+    "autor": "Jordan Graham",
+    "plataforma": "download",
+    "imdb": "5.1",
+    "imdbId": "tt10556320",
+    "status": "Dropado",
+    "ini": "2026-12-18",
+    "fim": "2026-12-18",
+    "row": 1659,
+    "auto": true
+   }
+  },
+  {
+   "id": "f81c4d60a3",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Gift",
+    "en": "The Gift",
+    "ano": "2000",
+    "autor": "Sam Raimi",
+    "plataforma": "download",
+    "imdb": "6.7",
+    "imdbId": "tt0219699",
+    "status": "Concluído",
+    "ini": "2026-12-18",
+    "fim": "2026-12-19",
+    "aval": "N:6.5",
+    "row": 1660,
+    "auto": true
    }
   }
  ],
