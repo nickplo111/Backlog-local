@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 16:21:57",
+ "versao": "2026-12-20 17:20:10",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1686,6 +1686,24 @@
     "fim": "2026-12-20",
     "aval": "N:5",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "d5a1c93e44",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Clayface",
+    "en": "Clayface",
+    "ano": "2026",
+    "autor": "James Watkins",
+    "plataforma": "download",
+    "imdb": "7.3",
+    "imdbId": "tt34890576",
+    "status": "Em andamento",
+    "ini": "2026-12-20",
+    "row": 1663,
+    "auto": true
    }
   }
  ],
