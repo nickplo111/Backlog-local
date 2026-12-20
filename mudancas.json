@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-19 22:24:51",
+ "versao": "2026-12-20 13:02:54",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1660,6 +1660,23 @@
     "fim": "2026-12-19",
     "aval": "N:7",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "b7d3f0e8a2",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Night House",
+    "en": "The Night House",
+    "ano": "2020",
+    "plataforma": "download",
+    "imdb": "6.4",
+    "imdbId": "tt9731534",
+    "status": "Em andamento",
+    "ini": "2026-12-20",
+    "row": 1662,
+    "auto": true
    }
   }
  ],
