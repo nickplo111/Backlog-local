@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-21 20:29:11",
+ "versao": "2026-12-21 20:39:52",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1713,6 +1713,26 @@
     "fim": "2026-12-21",
     "aval": "N:7.5",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "5e0b7d2a96",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Huntsman",
+    "en": "The Huntsman",
+    "ptbr": "Padrões de Morte",
+    "ano": "2026",
+    "plataforma": "prime",
+    "imdb": "4.0",
+    "imdbId": "tt21087510",
+    "status": "Concluído",
+    "ini": "2026-12-18",
+    "fim": "2026-12-21",
+    "aval": "N:3",
+    "row": 1664,
+    "auto": true
    }
   }
  ],
