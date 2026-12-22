@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-22 13:40:23",
+ "versao": "2026-12-22 17:06:35",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1808,6 +1808,15 @@
     "ini": "2026-12-22",
     "row": 1668,
     "auto": true
+   }
+  },
+  {
+   "id": "2f8b6d1e4a",
+   "rev": 2,
+   "item": {
+    "fim": "2026-12-22",
+    "aval": "N:4",
+    "status": "Concluído"
    }
   }
  ],
