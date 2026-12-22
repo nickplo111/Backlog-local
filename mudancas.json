@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-21 20:39:52",
+ "versao": "2026-12-22 13:24:25",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1732,6 +1732,57 @@
     "fim": "2026-12-21",
     "aval": "N:3",
     "row": 1664,
+    "auto": true
+   }
+  },
+  {
+   "id": "a1f6c3d902",
+   "rev": 1,
+   "item": {
+    "tipo": "Game",
+    "nome": "The Saboteur",
+    "en": "The Saboteur",
+    "autor": "Pandemic Studios - Electronic Arts",
+    "ano": "2024",
+    "plataforma": "steam",
+    "steamId": "24880",
+    "status": "Em andamento",
+    "ini": "2026-12-21",
+    "row": 1665,
+    "auto": true
+   }
+  },
+  {
+   "id": "c7e2b48f15",
+   "rev": 1,
+   "item": {
+    "tipo": "Game",
+    "nome": "Remnant 2",
+    "en": "Remnant II",
+    "autor": "Gunfire Games - Arc Games",
+    "ano": "2023",
+    "plataforma": "steam",
+    "steamId": "1282100",
+    "status": "Em andamento",
+    "ini": "2026-12-21",
+    "row": 1666,
+    "auto": true
+   }
+  },
+  {
+   "id": "e94d0a6b7c",
+   "rev": 1,
+   "item": {
+    "tipo": "Game",
+    "nome": "Gloomwood",
+    "en": "Gloomwood",
+    "autor": "Dillon Rogers, David Szymanski, Nate Berens, Thomas Porta - New Blood Interactive",
+    "ano": "2022",
+    "plataforma": "steam",
+    "steamId": "1150760",
+    "status": "Em andamento",
+    "ini": "2026-12-21",
+    "row": 1667,
     "auto": true
    }
   }
