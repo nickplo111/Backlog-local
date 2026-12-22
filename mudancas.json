@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-22 17:06:35",
+ "versao": "2026-12-22 19:07:29",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1817,6 +1817,24 @@
     "fim": "2026-12-22",
     "aval": "N:4",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "8a3e5c7d10",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Exit 8",
+    "en": "Exit 8",
+    "ano": "2025",
+    "autor": "Genki Kawamura",
+    "plataforma": "download",
+    "imdb": "6.5",
+    "imdbId": "tt35222590",
+    "status": "Em andamento",
+    "ini": "2026-12-22",
+    "row": 1669,
+    "auto": true
    }
   }
  ],
