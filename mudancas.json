@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-22 13:25:00",
+ "versao": "2026-12-22 13:40:23",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1791,6 +1791,23 @@
    "rev": 2,
    "item": {
     "ano": "2009"
+   }
+  },
+  {
+   "id": "2f8b6d1e4a",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Another",
+    "en": "Another",
+    "ano": "2012",
+    "plataforma": "download",
+    "imdb": "5.4",
+    "imdbId": "tt1891747",
+    "status": "Em andamento",
+    "ini": "2026-12-22",
+    "row": 1668,
+    "auto": true
    }
   }
  ],
