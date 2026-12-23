@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-22 19:07:29",
+ "versao": "2026-12-23 16:32:58",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1834,6 +1834,34 @@
     "status": "Em andamento",
     "ini": "2026-12-22",
     "row": 1669,
+    "auto": true
+   }
+  },
+  {
+   "id": "8a3e5c7d10",
+   "rev": 2,
+   "item": {
+    "fim": "2026-12-22",
+    "aval": "N:6",
+    "status": "Concluído"
+   }
+  },
+  {
+   "id": "3d7a9f0c61",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Send Help",
+    "en": "Send Help",
+    "ano": "2026",
+    "plataforma": "download",
+    "imdb": "6.7",
+    "imdbId": "tt8036976",
+    "status": "Concluído",
+    "ini": "2026-12-22",
+    "fim": "2026-12-22",
+    "aval": "N:7.5",
+    "row": 1670,
     "auto": true
    }
   }
