@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-23 16:36:10",
+ "versao": "2026-12-23 19:38:35",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1881,6 +1881,13 @@
     "ini": "2026-12-23",
     "row": 1671,
     "auto": true
+   }
+  },
+  {
+   "id": "2f8b6d1e4a",
+   "rev": 3,
+   "item": {
+    "capa_url": "https://m.media-amazon.com/images/M/MV5BNzMxOGE4ODAtOTcxNS00MjRlLWJmNWQtZTIzM2EzNzRkNDYyXkEyXkFqcGc@._V1_.jpg"
    }
   }
  ],
