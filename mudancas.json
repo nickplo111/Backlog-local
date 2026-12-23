@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-23 16:32:58",
+ "versao": "2026-12-23 16:36:10",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1862,6 +1862,24 @@
     "fim": "2026-12-22",
     "aval": "N:7.5",
     "row": 1670,
+    "auto": true
+   }
+  },
+  {
+   "id": "c0d4e8b21f",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Invasion of the Body Snatchers",
+    "en": "Invasion of the Body Snatchers",
+    "ano": "1978",
+    "autor": "Philip Kaufman",
+    "plataforma": "download",
+    "imdb": "7.4",
+    "imdbId": "tt0077745",
+    "status": "Em andamento",
+    "ini": "2026-12-23",
+    "row": 1671,
     "auto": true
    }
   }
