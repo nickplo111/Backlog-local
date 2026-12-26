@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-26 14:51:04",
+ "versao": "2026-12-26 14:52:18",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1907,6 +1907,28 @@
     "fim": "2026-12-26",
     "aval": "N:6",
     "row": 1672,
+    "auto": true
+   }
+  },
+  {
+   "id": "7b1e5f9a2d",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Man with the Bag",
+    "en": "The Man with the Bag",
+    "ptbr": "Missão Resgate de Natal",
+    "ano": "2026",
+    "plataforma": "prime",
+    "imdb": "5.6",
+    "imdbId": "tt16995302",
+    "status": "Dropado",
+    "ini": "2026-12-24",
+    "fim": "2026-12-24",
+    "companhia": true,
+    "aval": "",
+    "notas": "com Tati",
+    "row": 1673,
     "auto": true
    }
   }
