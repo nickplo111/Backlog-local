@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-23 19:38:35",
+ "versao": "2026-12-26 14:51:04",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1888,6 +1888,26 @@
    "rev": 3,
    "item": {
     "capa_url": "https://m.media-amazon.com/images/M/MV5BNzMxOGE4ODAtOTcxNS00MjRlLWJmNWQtZTIzM2EzNzRkNDYyXkEyXkFqcGc@._V1_.jpg"
+   }
+  },
+  {
+   "id": "f2a9d61c08",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Buddy",
+    "en": "Buddy",
+    "ano": "2026",
+    "autor": "Casper Kelly",
+    "plataforma": "download",
+    "imdb": "6.5",
+    "imdbId": "tt37281055",
+    "status": "Concluído",
+    "ini": "2026-12-25",
+    "fim": "2026-12-26",
+    "aval": "N:6",
+    "row": 1672,
+    "auto": true
    }
   }
  ],
