@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-26 14:52:18",
+ "versao": "2026-12-28 16:26:48",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -1930,6 +1930,77 @@
     "notas": "com Tati",
     "row": 1673,
     "auto": true
+   }
+  },
+  {
+   "id": "4c7e0a13f9",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Woman in Cabin 10",
+    "en": "The Woman in Cabin 10",
+    "ano": "2025",
+    "autor": "Simon Stone",
+    "plataforma": "download",
+    "imdb": "5.8",
+    "imdbId": "tt7130300",
+    "status": "Concluído",
+    "ini": "2026-12-28",
+    "fim": "2026-12-28",
+    "aval": "N:7 TM:8",
+    "row": 1674
+   }
+  },
+  {
+   "id": "9a5d2f7e18",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Mutiny",
+    "en": "Mutiny",
+    "ano": "2026",
+    "plataforma": "download",
+    "imdb": "5.7",
+    "imdbId": "tt32338669",
+    "status": "Concluído",
+    "ini": "2026-12-27",
+    "fim": "2026-12-27",
+    "aval": "N:4 TM:5.5",
+    "row": 1675
+   }
+  },
+  {
+   "id": "e6b8c1d4a0",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "Haunter",
+    "en": "Haunter",
+    "ano": "2013",
+    "plataforma": "download",
+    "imdb": "5.9",
+    "imdbId": "tt2345567",
+    "status": "Concluído",
+    "ini": "2026-12-26",
+    "fim": "2026-12-26",
+    "aval": "N:6.5",
+    "row": 1676
+   }
+  },
+  {
+   "id": "b3f0d9e572",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "We Bury the Dead",
+    "en": "We Bury the Dead",
+    "ano": "2024",
+    "plataforma": "download",
+    "imdb": "5.6",
+    "imdbId": "tt29713093",
+    "status": "Em andamento",
+    "ini": "2026-12-26",
+    "row": 1677
    }
   }
  ],
