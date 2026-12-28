@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-28 16:29:55",
+ "versao": "2026-12-28 16:30:51",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2022,6 +2022,20 @@
    "rev": 2,
    "item": {
     "autor": "Jean-François Richet"
+   }
+  },
+  {
+   "id": "4c7e0a13f9",
+   "rev": 2,
+   "item": {
+    "companhia": true
+   }
+  },
+  {
+   "id": "9a5d2f7e18",
+   "rev": 3,
+   "item": {
+    "companhia": true
    }
   }
  ],
