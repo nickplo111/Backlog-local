@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-28 16:26:48",
+ "versao": "2026-12-28 16:29:55",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2001,6 +2001,27 @@
     "status": "Em andamento",
     "ini": "2026-12-26",
     "row": 1677
+   }
+  },
+  {
+   "id": "b3f0d9e572",
+   "rev": 2,
+   "item": {
+    "autor": "Zak Hilditch"
+   }
+  },
+  {
+   "id": "e6b8c1d4a0",
+   "rev": 2,
+   "item": {
+    "autor": "Vincenzo Natali"
+   }
+  },
+  {
+   "id": "9a5d2f7e18",
+   "rev": 2,
+   "item": {
+    "autor": "Jean-François Richet"
    }
   }
  ],
