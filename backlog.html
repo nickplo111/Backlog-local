@@ -5243,7 +5243,7 @@ function renderInicio(v) {
       </button>` : ''}
     </section>`;
   const linhaAnd = and.slice(0, 14).map(it => { const d0 = todayNum() - dayNum(it.ini); return v2poster(it, `<span class="v2-tag">${esc(catOf(it.tipo).id)}</span><span class="v2-sub2">${d0 <= 0 ? 'hoje' : 'há ' + fmtDias(d0)}</span>`); }).join('');
-  const linhaRec = recentes.map(it => { const n = nota(it), im = String(it.imdb || ''); return v2poster(it, `<span class="v2-notas">${n != null ? `<em class="n">N ${n}</em>` : ''}${/^\d/.test(im) ? `<em class="imdb">IMDb ${esc(im)}</em>` : ''}</span>`); }).join('');
+  const linhaRec = recentes.map(it => { const n = nota(it), im = String(it.imdb || ''); return v2poster(it, `<span class="v2-notas">${parseAval(it.aval).tags.filter(t => t.k === 'N' || t.k === 'TM').map(t => `<em class="n">${t.k} ${t.v}</em>`).join('')}${/^\d/.test(im) ? `<em class="imdb">IMDb ${esc(im)}</em>` : ''}</span>`); }).join('');
   const deck = v2deckHtml(and, m);
   v.innerHTML = `<div class="v2-home">
     <div class="v2-bg" aria-hidden="true">${heroIt ? coverHtml(heroIt) : ''}</div>

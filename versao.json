@@ -1,7 +1,7 @@
 {
- "versao": "2026-12-28 16:30:51",
+ "versao": "2026-12-28 16:35:05",
  "arquivos": {
-  "backlog.html": "691e70bf3c3633192ddbd3f1d64c7a1141b64ebcedf0008015240e1dc3f11244",
+  "backlog.html": "59191b3f5a01c2b2bfe72b004901ba19d167f87bbf3a353d484ac01755e41b40",
   "claude-local.js": "823217967a8cbfba36646d59d0823ae5957840aaa8a03f66649b54c5383fd376",
   "servidor.py": "a2a6f5862d2cf4a1fba797cd1e2f3386dae09e603b07872dbab42e2f326364e9",
   "icone.png": "2a1472fec43c1bb4ac46ee557a5762616195c73c70faed3ab9c5891a1d1e37a9",
