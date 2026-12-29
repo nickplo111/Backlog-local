@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-28 16:30:51",
+ "versao": "2026-12-29 00:46:44",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2036,6 +2036,25 @@
    "rev": 3,
    "item": {
     "companhia": true
+   }
+  },
+  {
+   "id": "d8f2a6c3b1",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Last Client",
+    "en": "The Last Client",
+    "ano": "2022",
+    "plataforma": "prime",
+    "imdb": "6.4",
+    "imdbId": "tt17595262",
+    "status": "Concluído",
+    "ini": "2026-12-28",
+    "fim": "2026-12-28",
+    "aval": "N:6.5 TM:6",
+    "companhia": true,
+    "row": 1678
    }
   }
  ],
