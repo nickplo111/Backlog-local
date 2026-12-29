@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-29 00:48:24",
+ "versao": "2026-12-29 00:50:13",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2064,6 +2064,13 @@
     "fim": "2026-12-26",
     "aval": "N:7",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "d8f2a6c3b1",
+   "rev": 2,
+   "item": {
+    "autor": "Anders Rønnow Klarlund"
    }
   }
  ],
