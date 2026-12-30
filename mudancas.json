@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-29 00:50:13",
+ "versao": "2026-12-30 15:48:38",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2071,6 +2071,33 @@
    "rev": 2,
    "item": {
     "autor": "Anders Rønnow Klarlund"
+   }
+  },
+  {
+   "id": "b3f0d9e572",
+   "rev": 3,
+   "item": {
+    "fim": "2026-12-29",
+    "aval": "N:4",
+    "status": "Concluído"
+   }
+  },
+  {
+   "id": "5c9e1d7b40",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Blackcoat's Daughter",
+    "en": "The Blackcoat's Daughter",
+    "ano": "2015",
+    "plataforma": "download",
+    "imdb": "5.9",
+    "imdbId": "tt3286052",
+    "status": "Concluído",
+    "ini": "2026-12-29",
+    "fim": "2026-12-29",
+    "aval": "N:4",
+    "row": 1679
    }
   }
  ],
