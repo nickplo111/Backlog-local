@@ -1,5 +1,5 @@
 {
- "versao": "2027-01-02 14:17:12",
+ "versao": "2027-01-02 14:18:10",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2117,6 +2117,25 @@
     "fim": "2027-01-02",
     "aval": "N:5.5",
     "row": 1680,
+    "auto": true
+   }
+  },
+  {
+   "id": "3f9a0d6e81",
+   "rev": 1,
+   "item": {
+    "tipo": "Série",
+    "nome": "Scarpetta",
+    "en": "Scarpetta",
+    "ano": "2026",
+    "autor": "Liz Sarnoff",
+    "imdb": "6.1",
+    "imdbId": "tt14786934",
+    "status": "Concluído",
+    "fim": "2026-12-31",
+    "aval": "N:5 TM:8",
+    "companhia": true,
+    "row": 1681,
     "auto": true
    }
   }
