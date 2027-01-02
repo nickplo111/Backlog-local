@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-30 15:48:38",
+ "versao": "2027-01-02 14:17:12",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2098,6 +2098,26 @@
     "fim": "2026-12-29",
     "aval": "N:4",
     "row": 1679
+   }
+  },
+  {
+   "id": "1e7c4b9a6d",
+   "rev": 1,
+   "item": {
+    "tipo": "Filme",
+    "nome": "The Lost Boys",
+    "en": "The Lost Boys",
+    "ano": "1987",
+    "autor": "Joel Schumacher",
+    "plataforma": "download",
+    "imdb": "7.2",
+    "imdbId": "tt0093437",
+    "status": "Concluído",
+    "ini": "2027-01-02",
+    "fim": "2027-01-02",
+    "aval": "N:5.5",
+    "row": 1680,
+    "auto": true
    }
   }
  ],
