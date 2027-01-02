@@ -1,5 +1,5 @@
 {
- "versao": "2027-01-02 14:21:14",
+ "versao": "2027-01-02 14:21:39",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2172,6 +2172,13 @@
     "ini": "2027-01-01",
     "row": 1682,
     "auto": true
+   }
+  },
+  {
+   "id": "6d1a8f3c27",
+   "rev": 2,
+   "item": {
+    "companhia": true
    }
   }
  ],
