@@ -1,5 +1,5 @@
 {
- "versao": "2027-01-02 14:19:32",
+ "versao": "2027-01-02 14:20:10",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2145,6 +2145,15 @@
    "item": {
     "plataforma": "prime",
     "ini": "2026-11-14"
+   }
+  },
+  {
+   "id": "c0d4e8b21f",
+   "rev": 2,
+   "item": {
+    "fim": "2027-01-01",
+    "aval": "N:6",
+    "status": "Concluído"
    }
   }
  ],
