@@ -1,5 +1,5 @@
 {
- "versao": "2027-01-02 14:20:10",
+ "versao": "2027-01-02 14:21:14",
  "aplicar": [
   {
    "id": "nmwjl6qiamummy",
@@ -2154,6 +2154,24 @@
     "fim": "2027-01-01",
     "aval": "N:6",
     "status": "Concluído"
+   }
+  },
+  {
+   "id": "6d1a8f3c27",
+   "rev": 1,
+   "item": {
+    "tipo": "Série",
+    "nome": "The Innocent",
+    "en": "The Innocent",
+    "ptbr": "O Inocente",
+    "ano": "2021",
+    "plataforma": "netflix",
+    "imdb": "7.8",
+    "imdbId": "tt10147644",
+    "status": "Em andamento",
+    "ini": "2027-01-01",
+    "row": 1682,
+    "auto": true
    }
   }
  ],
